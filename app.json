@@ -20,10 +20,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.dhivyadharshini.m.OceanGuardSplash"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "56371bf7-5712-4e2f-9d56-f024b6cb4cc4"
+      }
+    },
+    "owner": "dhivyadharshini.m"
   }
 }
